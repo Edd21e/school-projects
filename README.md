@@ -10,7 +10,7 @@ This repository documents my learning progress and practical experience. The pro
 | --- | --- | --- |
 | Java | [Sammelbestellungen](java/Sammelbestellungen/) | A console application for managing group orders, account balances, stock and discounts. |
 | Java | [4 gewinnt](java/VierGewinnt/) | A two-player console game where players take turns dropping pieces to connect four in a row. |
-| Java | [Bahnhof](java/Bahnhof/) | Models a train's departure time, destination, locomotive, and carriages. The source does not compile because `Zug.ausgeben()` is missing. |
+| Java | [Bahnhof](java/Bahnhof/) | Models a train's departure time, destination, locomotive, and carriages. |
 | Java | [Fahrzeuge](java/Fahrzeuge/) | A console exercise that models cars and bicycles, including car colors, engine state, and gear changes. |
 
 ## Languages
