@@ -9,6 +9,7 @@ This repository documents my learning progress and practical experience. The pro
 | Area | Project | Description |
 | --- | --- | --- |
 | Java | [Sammelbestellungen](java/Sammelbestellungen/) | A console application for managing group orders, account balances, stock and discounts. |
+| Java | [4 gewinnt](java/VierGewinnt/) | A two-player console game where players take turns dropping pieces to connect four in a row. |
 
 ## Languages
 
